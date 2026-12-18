@@ -1,47 +1,145 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Trading Shift | Gaza – نقطة تحوّل</title>
-<meta name="description" content="Trading Shift publishes educational trading content in Gaza and Palestine.">
+<title>Trading Shift | نقطة تحوّل — معرفة وأفكار ومشاريع من غزة للعالم</title>
+<meta name="description" content="كل معرفة… نقطة تحوّل، وكل شغف… بداية نجاح. Trading Shift | نقطة تحوّل من غزة: التداول بوعي بالشراكة مع أكاديمية iTradePro، ومهارات المستقبل بالذكاء الاصطناعي والتسويق والتجارة الإلكترونية، وأفكار بتصير مشاريع.">
+<meta property="og:title" content="Trading Shift | نقطة تحوّل">
+<meta property="og:description" content="كل معرفة… نقطة تحوّل، وكل شغف… بداية نجاح — مهارات المستقبل من غزة.">
+<meta property="og:image" content="https://tradingshiftgaza.com/assets/og.jpg">
+<meta property="og:url" content="https://tradingshiftgaza.com/">
+<meta name="theme-color" content="#0A1F44">
 <link rel="icon" href="/assets/favicon.png">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/tajawal@5/arabic-500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/tajawal@5/arabic-700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/tajawal@5/arabic-800.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/tajawal@5/latin-500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/tajawal@5/latin-700.css">
+<style>
+:root{--navy:#0D1F4F;--navy-d:#06102C;--blue:#3484FF;--gold:#E3A21A;--ink:#1b2236;--muted:#5d6680;--bg:#f5f7fc;--line:#e3e8f3}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Tajawal,system-ui,"Segoe UI",Tahoma,sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;font-weight:500}
+a{color:var(--blue)}
+.wrap{max-width:1040px;margin:auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:5;background:rgba(6,16,44,.92);backdrop-filter:blur(8px);color:#fff}
+header.top .wrap{display:flex;align-items:center;gap:12px;height:64px}
+header.top img{width:40px;height:40px;border-radius:50%;box-shadow:0 0 0 2px rgba(227,162,26,.7)}
+header.top b{font-size:17px;letter-spacing:.3px}
+header.top nav{margin-inline-start:auto;display:flex;gap:18px;font-size:15px}
+header.top nav a{color:#dbe3f7;text-decoration:none}
+header.top nav a:hover{color:var(--gold)}
+.hero{background:radial-gradient(circle at 50% 30%,#1a3478 0,var(--navy) 45%,var(--navy-d) 100%);color:#fff;text-align:center;padding:64px 0 72px;overflow:hidden}
+.hero .seal{width:150px;height:150px;border-radius:50%;box-shadow:0 0 0 3px rgba(227,162,26,.8),0 14px 40px rgba(0,0,0,.45)}
+.hero h1{font-size:clamp(30px,6vw,48px);margin:22px 0 6px;font-weight:800}
+.hero h1 span{direction:ltr;unicode-bidi:isolate}
+.hero .slogan{font-size:clamp(19px,3.6vw,27px);color:var(--gold);font-weight:700;margin:10px 0 22px}
+.values{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.values span{border:1px solid rgba(227,162,26,.55);border-radius:999px;padding:6px 20px;font-weight:700;font-size:17px}
+.hero .intro{max-width:720px;margin:26px auto 0;color:#e6ecfb;font-size:clamp(16px,2.6vw,19px)}
+.hero .partner{margin-top:12px;color:#c3cff0;font-size:15px}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:12px;font-weight:700;text-decoration:none}
+.btn.gold{background:var(--gold);color:var(--navy-d)}
+.btn.ghost{border:1px solid rgba(255,255,255,.4);color:#fff}
+section{padding:56px 0}
+h2{color:var(--navy);font-size:clamp(24px,4vw,32px);margin:0 0 8px;font-weight:800}
+.lead{color:var(--muted);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.grid{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 2px 12px rgba(13,31,79,.05)}
+.card{position:relative}
+.card.core{border:2px solid var(--gold);background:linear-gradient(180deg,#fffaf0 0,#fff 60%)}
+.badge{position:absolute;top:16px;left:16px;background:var(--gold);color:var(--navy-d);font-weight:800;font-size:13px;padding:3px 12px;border-radius:999px}
+.card .ic{width:44px;height:44px;border-radius:12px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-size:22px;margin-bottom:12px}
+.card h3{margin:0 0 6px;color:var(--navy);font-size:19px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.partner-box{display:grid;grid-template-columns:1.2fr 1fr;gap:22px;align-items:center}
+.partner-box .card.navy{background:var(--navy);color:#fff;border:0}
+.partner-box .card.navy h3{color:var(--gold);margin-top:22px}
+.partner-box .card.navy p{color:#d3dcf3}
+.ideas{background:linear-gradient(135deg,#fff 0,#fff8e6 100%);border:1px solid #f1dca8}
+.ideas ul{margin:10px 0 18px;padding-inline-start:20px;color:var(--muted)}
+.note{border-inline-start:4px solid var(--gold);padding:12px 16px;background:#fff8e8;border-radius:8px;color:#5a4a1c;font-size:15px}
+.socials{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.soc{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.soc i{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;color:#fff;font-style:normal;font-weight:800;font-size:15px;flex:none}
+.soc b{display:block;color:var(--navy)}
+.soc small{color:var(--muted);direction:ltr;unicode-bidi:isolate}
+.en{direction:ltr;text-align:left}
+.en h2{font-size:24px}
+.en p,.en li{color:var(--muted);font-size:15.5px}
+footer{background:var(--navy-d);color:#9fb0dc;text-align:center;font-size:14px;padding:28px 20px}
+footer a{color:#dbe3f7}
+@media (max-width:720px){.partner-box{grid-template-columns:1fr}header.top nav{gap:12px;font-size:14px}header.top b{display:none}section{padding:42px 0}}
+</style>
 </head>
 <body>
-<header><div class="bar"><img src="/assets/icon-256.png" alt="Trading Shift logo"><b>TRADING SHIFT | GAZA</b>
-<nav><a href="/">Home</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></nav></div></header>
-<main>
-<section class="card hero">
-<img src="/assets/icon-256.png" alt="Trading Shift">
-<h1>Trading Shift | Gaza</h1>
-<p class="tag">نقطة تحوّل</p>
-<p>Trading Shift is an educational trading brand based in Gaza, Palestine. We publish educational content about financial markets, risk management and disciplined trading — teaching trading the right way, not as gambling.</p>
-</section>
+<header class="top"><div class="wrap">
+<img src="/assets/seal.jpg" alt="Trading Shift | نقطة تحوّل"><b>Trading Shift | نقطة تحوّل</b>
+<nav><a href="#skills">مهاراتنا</a><a href="#partners">الشراكات</a><a href="#contact">تواصل</a><a href="#en">English</a></nav>
+</div></header>
 
-<section class="card">
-<h2>What we do</h2>
-<ul>
-<li>Educational videos, posts and stories about trading and risk management.</li>
-<li>Updates about our training programs in partnership with iTradePro Academy.</li>
-<li>Publishing our own content to our official social media accounts (TikTok, Instagram, Facebook and Telegram).</li>
-</ul>
+<section class="hero"><div class="wrap">
+<img class="seal" src="/assets/seal.jpg" alt="ختم Trading Shift | نقطة تحوّل">
+<h1><span>Trading Shift</span> | نقطة تحوّل</h1>
+<p class="slogan">كل معرفة… نقطة تحوّل، وكل شغف… بداية نجاح</p>
+<div class="values"><span>وعي</span><span>انضباط</span><span>قرار</span></div>
+<p class="intro">أساسنا التداول بوعي وانضباط، بالشراكة مع اسم قوي بالمجال.<br>ومن هون بنتوسّع لمهارات المستقبل، وبنحوّل الأفكار لمشاريع، من غزة لفلسطين وللعالم.</p>
+<p class="partner">بالشراكة مع أكاديمية iTradePro بإشراف م. أحمد الشريف 🇵🇸</p>
+<div class="cta"><a class="btn gold" href="#skills">اكتشف مجالاتنا</a><a class="btn ghost" href="#partners">عندك فكرة أو شراكة؟</a></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2>مجالاتنا: مهارات المستقبل</h2>
+<p class="lead">التداول أساسنا، وحوله بنبني مظلة بتجمع المعرفة والأفكار والمشاريع، وبتكبر مع كل فرصة جديدة.</p>
+<div class="grid">
+<div class="card core"><span class="badge">أساسنا</span><div class="ic">📊</div><h3>التداول والأسواق المالية</h3><p>فهم الأسواق وإدارة المخاطر بوعي وانضباط، مش قمار، بالشراكة مع أكاديمية iTradePro.</p></div>
+<div class="card"><div class="ic">🤖</div><h3>الذكاء الاصطناعي</h3><p>أدوات عملية بتوفّر الوقت وبترفع الإنتاجية، والقرار بيضل للإنسان.</p></div>
+<div class="card"><div class="ic">📣</div><h3>التسويق والسوشيال ميديا</h3><p>بناء العلامات التجارية، وصناعة المحتوى، والإعلانات اللي بتوصل وبتأثر.</p></div>
+<div class="card"><div class="ic">🛒</div><h3>التجارة الإلكترونية</h3><p>من الفكرة للمتجر للبيع أونلاين، ومهارات بتفتح أبواب رزق جديدة.</p></div>
+<div class="card"><div class="ic">🎓</div><h3>التعليم والدورات</h3><p>برامج تدريبية عملية، وبنبني شراكات لشهادات ودورات باعتمادات أقوى.</p></div>
+<div class="card"><div class="ic">💡</div><h3>أفكار بتصير مشاريع</h3><p>نتبنّى الأفكار المميزة ونربطها بالشركاء والممولين والحاضنات.</p></div>
+</div>
+</div></section>
+
+<section id="partners" style="padding-top:0"><div class="wrap">
+<h2>شراكاتنا</h2>
+<p class="lead">ميزتنا إنّا مش لحالنا: شريكنا كيان قوي واسم إله وزنه، ومنه بنبني شبكة شراكات واتفاقيات محلية ودولية.</p>
+<div class="partner-box">
+<div class="card navy"><span class="badge">ميزتنا التنافسية</span><h3>شريكنا التعليمي: أكاديمية iTradePro</h3><p>بإشراف م. أحمد الشريف، كيان قوي وموجود، واسم إله حضوره وثقله بالتداول. ومعه برامج بالذكاء الاصطناعي، والسوشيال ميديا، والتجارة الإلكترونية.</p></div>
+<div class="card ideas"><h3 style="margin:0;color:var(--navy)">عندك فكرة أو حابب تكون شريك؟</h3>
+<ul><li>صاحب فكرة أو مشروع ناشئ</li><li>ممول، مستثمر أو حاضنة أعمال</li><li>شركة أو جهة اعتماد وشهادات</li><li>مؤسسة تعليمية أو تدريبية</li></ul>
+<a class="btn gold" href="mailto:mohmmedsaid2017@gmail.com?subject=%D8%B4%D8%B1%D8%A7%D9%83%D8%A9%20%D9%85%D8%B9%20Trading%20Shift">راسلنا</a></div>
+</div>
+</div></section>
+
+<section id="contact" style="padding-top:0"><div class="wrap">
+<h2>تابعنا</h2>
+<p class="lead">نفس الهوية ونفس الرسالة على كل منصاتنا الرسمية.</p>
+<div class="socials">
+<a class="soc" href="https://www.facebook.com/tradingshiftgaza"><i style="background:#1877f2">f</i><span><b>فيسبوك</b><small>Trading Shift</small></span></a>
+<a class="soc" href="https://www.instagram.com/tradingshiftgaza"><i style="background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af)">IG</i><span><b>إنستغرام</b><small>@tradingshiftgaza</small></span></a>
+<a class="soc" href="https://t.me/tradingshiftgaza"><i style="background:#229ed9">TG</i><span><b>تيليجرام</b><small>t.me/tradingshiftgaza</small></span></a>
+<a class="soc" href="https://www.tiktok.com/@tradingshiftgaza"><i style="background:#111">TT</i><span><b>تيك توك</b><small>@tradingshiftgaza</small></span></a>
+</div>
+<p style="margin-top:18px">البريد: <a href="mailto:mohmmedsaid2017@gmail.com">mohmmedsaid2017@gmail.com</a></p>
+<p class="note">تنبيه بخصوص محتوى الأسواق المالية: هو تعليمي فقط، وليس نصيحة مالية أو استثمارية. التداول فيه مخاطر عالية وممكن يؤدي لخسارة رأس المال.</p>
+</div></section>
+
+<section id="en" class="en" style="padding-top:0"><div class="wrap">
+<div class="card">
+<h2>About Trading Shift</h2>
+<p>Trading Shift | نقطة تحوّل is a Gaza-based brand, Palestine. Our motto: <em>"Every piece of knowledge is a turning point, and every passion is the start of success."</em> Our core is disciplined, risk-aware trading education — not gambling — in partnership with iTradePro Academy, a strong and established name in the field. Around that core we are building a hub for future skills (practical AI, social media and marketing, e-commerce, training programs) and for turning promising ideas into ventures with partners, funders, incubators and accreditation bodies — starting from Gaza and growing across Palestine and the world. Educational partner: iTradePro Academy, supervised by Eng. Ahmed Al-Sharif.</p>
 <h2>How we use TikTok</h2>
 <p>Our internal publishing tool connects only to Trading Shift's own TikTok account (@tradingshiftgaza) through Login Kit and the Content Posting API. It is used to upload and publish our own educational videos and to view our account's basic statistics and video list. It does not access other users' accounts.</p>
-</section>
+<p>Contact: <a href="mailto:mohmmedsaid2017@gmail.com">mohmmedsaid2017@gmail.com</a> · <a href="/terms/">Terms of Service</a> · <a href="/privacy/">Privacy Policy</a></p>
+<p><small>Disclaimer: financial-markets content is educational only and is not financial or investment advice. Trading involves high risk and may result in loss of capital.</small></p>
+</div>
+</div></section>
 
-<section class="card ar">
-<h2>من نحن</h2>
-<p>Trading Shift علامة تعليمية في مجال التداول مقرها غزة، فلسطين. ننشر محتوى تعليمياً عن الأسواق المالية وإدارة المخاطر والتداول المنضبط، ونعلّم التداول بالطريقة الصحيحة وليس كمقامرة.</p>
-<p class="note">تنبيه: المحتوى تعليمي فقط وليس نصيحة مالية أو استثمارية. التداول ينطوي على مخاطر عالية وقد يؤدي إلى خسارة رأس المال.</p>
-</section>
-
-<section class="card">
-<h2>Contact</h2>
-<p>Email: <a href="mailto:mohmmedsaid2017@gmail.com">mohmmedsaid2017@gmail.com</a><br>
-TikTok: <a href="https://www.tiktok.com/@tradingshiftgaza">@tradingshiftgaza</a> · Instagram: <a href="https://www.instagram.com/tradingshiftgaza">@tradingshiftgaza</a> · Telegram: <a href="https://t.me/tradingshiftgaza">t.me/tradingshiftgaza</a></p>
-</section>
-</main>
-<footer>© 2026 Trading Shift | Gaza · <a href="/terms/">Terms of Service</a> · <a href="/privacy/">Privacy Policy</a></footer>
+<footer>© 2026 Trading Shift | نقطة تحوّل · غزة، فلسطين · <a href="/terms/">Terms of Service</a> · <a href="/privacy/">Privacy Policy</a></footer>
 </body>
 </html>
