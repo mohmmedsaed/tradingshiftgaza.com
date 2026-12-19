@@ -125,9 +125,9 @@ button.tile{font:inherit;text-align:inherit;cursor:pointer;width:100%;transition
 <script>
 (function(){
 var AR=document.documentElement.lang!=='en';
-var T=AR?{title:'تواصل معنا',sub:'عبّي البيانات، وبنرجعلك بأقرب وقت.',name:'الاسم',phone:'رقم الجوال',email:'البريد الإلكتروني',topic:'الموضوع',details:'التفاصيل',consent:'بوافق إنكم تتواصلوا معي بخصوص طلبي.',send:'أرسل',sending:'جاري الإرسال…',ok:'وصلنا طلبك، شكراً! بنتواصل معك قريباً.',err:'ما قدرنا نرسل هلأ. جرّب كمان مرة، أو راسلنا على mohmmedsaid2017@gmail.com',need:'عبّي كل الخانات ووافق على التواصل.',
+var T=AR?{title:'تواصل معنا',sub:'عبّي البيانات، وبنرجعلك بأقرب وقت.',name:'الاسم',phone:'رقم الجوال',email:'البريد الإلكتروني',topic:'الموضوع',details:'التفاصيل',consent:'بوافق إنكم تتواصلوا معي بخصوص طلبي.',send:'أرسل',sending:'جاري الإرسال…',ok:'وصلنا طلبك، شكراً! بنتواصل معك قريباً.',err:'ما قدرنا نرسل هلأ. جرّب كمان مرة، أو راسلنا على mohmmedsaid2017@gmail.com',need:'عبّي كل الخانات ووافق على التواصل.',act:'النموذج لسا بيستنى تفعيل من صاحب الموقع. جرّب بعد شوي.',
  topics:['فكرة مشروع','طلب خدمة','تعاون','تواصل عام']}
-:{title:'Contact us',sub:'Fill in your details and we will get back to you soon.',name:'Name',phone:'Mobile number',email:'Email',topic:'Topic',details:'Details',consent:'I agree to be contacted about my request.',send:'Send',sending:'Sending…',ok:'We received your request. Thank you! We will contact you soon.',err:'We could not send it right now. Please try again, or email mohmmedsaid2017@gmail.com',need:'Please fill in every field and agree to be contacted.',
+:{title:'Contact us',sub:'Fill in your details and we will get back to you soon.',name:'Name',phone:'Mobile number',email:'Email',topic:'Topic',details:'Details',consent:'I agree to be contacted about my request.',send:'Send',sending:'Sending…',ok:'We received your request. Thank you! We will contact you soon.',err:'We could not send it right now. Please try again, or email mohmmedsaid2017@gmail.com',need:'Please fill in every field and agree to be contacted.',act:'This form is waiting to be activated by the site owner. Please try again shortly.',
  topics:['Project idea','Service request','Collaboration','General inquiry']};
 var fm=document.getElementById('fm'),f=document.getElementById('fmF'),sel=f.topic,msg=f.querySelector('.fm-msg'),send=f.querySelector('.fm-send'),last=null;
 fm.querySelector('h3').textContent=T.title;fm.querySelector('.fm-sub').textContent=T.sub;send.textContent=T.send;
@@ -143,7 +143,7 @@ f.addEventListener('submit',function(e){e.preventDefault();
  send.disabled=true;send.textContent=T.sending;
  fetch('https://formsubmit.co/ajax/mohmmedsaid2017@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
   body:JSON.stringify({_subject:'Trading Shift · '+sel.value+' · '+f.elements.namedItem('name').value,_template:'table',_captcha:'false','الاسم / Name':f.elements.namedItem('name').value,'الجوال / Mobile':f.phone.value,'البريد / Email':f.email.value,'الموضوع / Topic':sel.value,'التفاصيل / Details':f.details.value,'اللغة / Language':AR?'العربية':'English','الصفحة / Page':location.href})})
- .then(function(r){return r.json()}).then(function(d){if(d&&String(d.success)==='true'){f.reset();msg.textContent=T.ok;msg.className='fm-msg good'}else throw 0})
+ .then(function(r){return r.json()}).then(function(d){if(d&&String(d.success)==='true'){f.reset();msg.textContent=T.ok;msg.className='fm-msg good'}else if(d&&/activat/i.test(String(d.message||''))){msg.textContent=T.act;msg.className='fm-msg bad'}else throw 0})
  .catch(function(){msg.textContent=T.err;msg.className='fm-msg bad'}).finally(function(){send.disabled=false;send.textContent=T.send})});
 })();
 </script>
