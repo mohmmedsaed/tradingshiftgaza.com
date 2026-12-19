@@ -144,7 +144,7 @@ f.addEventListener('submit',function(e){e.preventDefault();
  if(f._honey.value)return;
  send.disabled=true;send.textContent=T.sending;
  fetch('https://formsubmit.co/ajax/mohmmedsaid2017@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
-  body:JSON.stringify({_subject:'Trading Shift · '+sel.value+' · '+f.elements.namedItem('name').value,_template:'table',_captcha:'false','الاسم / Name':f.elements.namedItem('name').value,'الجوال / Mobile':f.phone.value,'البريد / Email':f.email.value,'الموضوع / Topic':sel.value,'التفاصيل / Details':f.details.value,'اللغة / Language':AR?'العربية':'English','الصفحة / Page':location.href})})
+  body:JSON.stringify({_subject:'Trading Shift · '+sel.value+' · '+f.elements.namedItem('name').value,_template:'table',_captcha:'false','الاسم / Name':f.elements.namedItem('name').value,'الجوال / Mobile':f.phone.value,email:f.email.value,_autoresponse:'شكراً لتواصلك مع Trading Shift | نقطة تحوّل. وصلنا طلبك وفريقنا بيتواصل معك قريباً. — Thank you for contacting Trading Shift. We received your request and will get back to you soon. 🌐 tradingshiftgaza.com','الموضوع / Topic':sel.value,'التفاصيل / Details':f.details.value,'اللغة / Language':AR?'العربية':'English','الصفحة / Page':location.href})})
  .then(function(r){return r.json()}).then(function(d){if(d&&String(d.success)==='true'){f.reset();msg.textContent=T.ok;msg.className='fm-msg good'}else if(d&&/activat/i.test(String(d.message||''))){msg.textContent=T.act;msg.className='fm-msg bad'}else throw 0})
  .catch(function(){msg.textContent=T.err;msg.className='fm-msg bad'}).finally(function(){send.disabled=false;send.textContent=T.send})});
 })();
