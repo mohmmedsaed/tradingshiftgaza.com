@@ -64,3 +64,4 @@ section.try{background:linear-gradient(135deg,#fffaf0 0,#fff 45%,#eef2fb 100%);b
 
 @media (max-width:900px){.svcs{grid-template-columns:1fr 1fr}.ipath{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.svcs{grid-template-columns:1fr}.ptabs{grid-template-columns:1fr}.ipath{grid-template-columns:1fr}.hpartner{padding:10px 12px}.hpartner b{font-size:15px}.ceo-card b{font-size:19px}}
+.depts{align-items:start}
