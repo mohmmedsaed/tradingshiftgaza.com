@@ -30,7 +30,7 @@ button.btn.outline{background:#fff;color:var(--navy);border:1.5px solid #E3A21A}
 @media (max-width:560px){.hero{padding:18px 0 22px!important}.hero .seal{width:68px!important;height:68px!important}.hero h1{font-size:25px!important}.hero .slogan{font-size:16.5px!important}.hero .intro{font-size:15px!important}}
 #team{background:linear-gradient(180deg,#fff 0,#eef2fb 100%)}#team h2{text-align:center}#team .lead{text-align:center;max-width:820px;margin-inline:auto}
 .tstats{display:grid;grid-template-columns:repeat(3,1fr);max-width:720px;margin:14px auto 18px;background:#fff;border-radius:18px;box-shadow:0 8px 30px rgba(13,31,79,.10);overflow:hidden}
-.tstats div{padding:14px 8px;text-align:center;color:var(--muted);font-size:14.5px;font-weight:700}.tstats div+div{border-inline-start:1px solid var(--line)}.tstats b{display:block;font-size:34px;line-height:1.1;font-weight:800;color:#0D1F4F}.tstats div:first-child b{color:#E3A21A}
+.tstats div{padding:14px 8px;text-align:center;color:var(--muted);font-size:14.5px;font-weight:700}.tstats div+div{border-inline-start:1px solid var(--line)}.tstats b{display:block;font-size:34px;line-height:1.1;font-weight:800;color:#0D1F4F}.tstats div:first-child b{color:#A86E00}
 .org-line{height:22px!important}.depts{position:relative;padding-top:18px}
 .depts:before{content:"";position:absolute;top:0;inset-inline:12.5%;height:2px;background:linear-gradient(90deg,transparent,#E3A21A 8%,#E3A21A 92%,transparent)}
 .dept{box-shadow:0 6px 18px rgba(13,31,79,.06);transition:transform .15s,box-shadow .15s}.dept:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(13,31,79,.12)}
